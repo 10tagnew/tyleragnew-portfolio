@@ -24,7 +24,9 @@ Then open http://localhost:8080.
 
 ## Hosting
 
-Deployed on Replit as a static deployment (see `.replit`, `publicDir = "public"`), with the custom domain tyleragnew.com pointed at it from GoDaddy DNS.
+The live site is still served by Replit as a static deployment (see `.replit`, `publicDir = "public"`), with tyleragnew.com pointed at it from GoDaddy DNS. Keep that setup in place until DNS moves.
+
+This repo also includes a GitHub Actions workflow (`.github/workflows/pages.yml`) that publishes `public/` to GitHub Pages. `public/CNAME` contains `tyleragnew.com` so the published artifact is ready for the custom domain. After Pages is enabled with source **GitHub Actions**, pushes to `main` deploy the site.
 
 ## Editing content
 
